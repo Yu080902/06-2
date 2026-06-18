@@ -1,0 +1,19 @@
+body{
+    font-family: Microsoft JhengHei;
+}
+
+#banner{
+    font-family: Microsoft JhengHei;
+    background-image: url(../img/bb.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    height: 300px;
+    background-size: cover;
+    margin-top: 3.5rem;
+}
+
+.title{
+    color:rgb(214, 202, 187);
+    font-weight: bold;
+    text-shadow:1px 1px 1px #444242;
+}

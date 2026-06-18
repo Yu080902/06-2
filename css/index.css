@@ -1,0 +1,20 @@
+body{
+    font-family: Microsoft JhengHei;
+    background-image: url(../img/3.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.col-lg-3{
+    background-color: rgba(235, 235, 235, 0.7);
+}
+
+.text{
+    height: 100vh;
+}
+
+.shade{
+    text-shadow:1px 1px 2px #444242;
+}

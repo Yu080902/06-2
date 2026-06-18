@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/bootstrap.css" type="text/css">
+    <link rel="stylesheet" href="css/detail.css" type="text/css">
+    <title>喵星人點名簿</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">喵星人點名簿</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">首頁</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">內容簡介</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="product.html">貓咪種類</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<div id="banner"></div>
+<div class="container">
+    <h3 class="mt-3 title">| 詳細介紹</h3>
+    <div class="row">
+        <div class="col-lg">
+            <img src="img/小 暹羅貓.png" class="img-thumbnail">
+        </div>
+        <div class="col-lg">
+            <h3>暹羅貓</h3>
+            <p>暹羅貓源自於泰國，是歷史悠久的貴族貓種。牠們最大的優點是智商極高、情感豐富且極度忠誠，被譽為「貓中之狗」，甚至能學會散步與撿球。然而壞處是非常黏人是著名的大喇叭，經常發出像嬰兒哭聲的宏亮叫聲，若長期缺乏陪伴易患上分離焦慮症、憂鬱症。此外牠們的毛色會隨溫度變黑，冬天可能變成一隻黑漆漆的挖煤工，需要主人給予高度陪伴與適當的溫暖。</p>
+            <p>飼養難度：★★★☆☆</p>
+            <p>快速認識：<span class="badge rounded-pill text-bg-success me-2">#忠誠的小貓咪</span><span class="badge rounded-pill text-bg-danger">#挖煤工之一</span></p>
+            <form class="row row-cols-lg-auto g-3 align-items-center">
+                <div class="col-12">
+                    <label class="visually" for="inlineFormInputGroupUsername">飼養小知識：</label>
+                    <div class="input-group"></div>
+                </div>
+                <div class="col-12">
+                    <label class="visually-hidden" for="inlineFormSelectPref">Ｑ</label>
+                    <select class="form-select" id="inlineFormSelectPref">
+                    <option selected value="">choose</option>
+                    <option value="1">暹羅貓日常陪伴與放電</option>
+                    <option value="2">分離焦慮與環境豐富化</option>
+                    <option value="3">毛色變化與冬季保暖妙招</option>
+                    </select>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-warning">❤️收藏品種</button>
+                    <button type="submit" class="btn btn-info"><a href="product.html" style="text-decoration: none;" class="text-black">🔍上一頁</a></button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<footer class="mt-3">
+  <p class="bg-dark text-center text-white py-2">@2026 All Rights Reserved</p>
+</footer>
+  <script src="js/bootstrap.js"></script>
+</body>
+</html>
